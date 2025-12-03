@@ -21,7 +21,7 @@ let numero : number = 0 , posicao : number = 0
 
 numero = leia.questionInt("Digite um numero para ver se ta na lista: ")
 
-if(listaNumero.indexOf(numero) && listaNumero.indexOf(numero) >= 0){
+if(listaNumero.includes(numero)){
   posicao = listaNumero.indexOf(numero)
   console.log(`O número ${numero} está localizado na posição: ${posicao}`)
 }else{
